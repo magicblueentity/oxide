@@ -152,12 +152,6 @@ KERNEL: KERNEL READY - STARTING SCHEDULER
 - Multicore/SMP support
 - Floating-point context saving
 
-## Documentation
-
-- **[ARCHITECTURE.md](ARCHITECTURE.md)** - Detailed design decisions and module overview (250+ lines)
-- **[BUILD_NOTES.md](BUILD_NOTES.md)** - Compilation, known issues, and design rationale (280+ lines)
-- **[COMPILATION_SUMMARY.md](COMPILATION_SUMMARY.md)** - Build error resolution report (170+ lines)
-
 ## Code Quality
 
 - **Zero Compilation Errors** - Passes `cargo build` with no warnings necessitating changes
