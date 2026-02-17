@@ -1,10 +1,10 @@
-# Oxide - x86_64 Monolithic Kernel in Rust
+# oxide - x86_64 Monolithic Kernel in Rust
 
 A production-grade, feature-rich x86_64 monolithic kernel written entirely in Rust with zero external OS dependencies.
 
 ## Overview
 
-Oxide is a bare-metal kernel implementation targeting the x86_64 ISA. It demonstrates modern kernel engineering principles through clean abstractions, modular architecture, and zero-cost designs—all while maintaining memory safety guarantees from Rust.
+oxide is a bare-metal kernel implementation targeting the x86_64 ISA. It demonstrates modern kernel engineering principles through clean abstractions, modular architecture, and zero-cost designs—all while maintaining memory safety guarantees from Rust.
 
 **This is NOT a toy project.** The codebase emphasizes architectural correctness, extensibility, and production-ready patterns.
 
