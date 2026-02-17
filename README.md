@@ -6,8 +6,6 @@ A production-grade, feature-rich x86_64 monolithic kernel written entirely in Ru
 
 oxide is a bare-metal kernel implementation targeting the x86_64 ISA. It demonstrates modern kernel engineering principles through clean abstractions, modular architecture, and zero-cost designs—all while maintaining memory safety guarantees from Rust.
 
-**This is NOT a toy project.** The codebase emphasizes architectural correctness, extensibility, and production-ready patterns.
-
 ## Key Features
 
 ### Architecture & Hardware Support
@@ -129,7 +127,7 @@ KERNEL: KERNEL READY - STARTING SCHEDULER
 
 ## Current Capabilities
 
-✅ **Implemented:**
+**Implemented:**
 - Complete GDT/IDT initialization
 - Exception handling (all 32 CPU exceptions)
 - Memory management (frames, virtual memory, heap)
@@ -139,13 +137,13 @@ KERNEL: KERNEL READY - STARTING SCHEDULER
 - Panic handling with CPU halt
 - Syscall interface
 
-⚠️ **In Progress:**
+**In Progress:**
 - Full ISR context switching (register save/restore)
 - Preemptive scheduling with timer interrupts
 - Ring 3 user-mode transition
 - Advanced page table mapping
 
-❌ **Not Yet Implemented:**
+**Not Yet Implemented:**
 - Block device drivers
 - File system (VFS)
 - Network stack
@@ -194,6 +192,6 @@ Licensed under the MIT License - see [LICENSE](LICENSE) file for details.
 
 ---
 
-**Status:** ✅ Fully compiled and ready for boot testing in QEMU.
+**Status:** Fully compiled and ready for boot testing in QEMU.
 
 **Last Updated:** February 2026
